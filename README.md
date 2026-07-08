@@ -1,7 +1,7 @@
 # E-commerce Frontend
 
 ## Student Information
-**Name:** Jan Bhanu
+**Name:** Shaik Kousar Bhanu
 
 ## Project Description
 This is an e-commerce frontend application built using React, Vite, and Tailwind CSS. It allows users to browse products, view product details, manage a shopping cart, and sign in.
